@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="garland-container">
+        <div class="light light-1"></div>
+        <div class="light light-2"></div>
+        <div class="light light-3"></div>
+        <div class="light light-4"></div>
+        <div class="light light-5"></div>
+        <div class="light light-6"></div>
+        <div class="light light-7"></div>
+        <div class="light light-8"></div>
+    </div>
+    <div class="particles-container" id="bg-particles"></div>
+
+    <!-- Intro Text -->
+    <div class="intro-text" id="intro-text">
+        <h1>С Новым Годом, Дашуля! ❤️</h1>
+        <p>Коснись куба, чтобы открыть подарок</p>
+    </div>
+
+    <!-- 3D Scene -->
+    <div class="scene" id="scene">
+        <div class="cube" id="gift-cube">
+            <div class="cube__face cube__face--front"></div>
+            <div class="cube__face cube__face--back"></div>
+            <div class="cube__face cube__face--right"></div>
+            <div class="cube__face cube__face--left"></div>
+            <div class="cube__face cube__face--top"></div>
+            <div class="cube__face cube__face--bottom"></div>
+        </div>
+    </div>
+
+    <!-- Revealed Card (Hidden Initially) -->
+    <div class="card-container hidden" id="card-container">
+        <div class="glass-card">
+            <div class="card-glow"></div>
+            <div class="card-content">
+                <div class="header-section">
+                    <div class="mc-icon">
+                        <ion-icon name="cube-outline"></ion-icon>
+                    </div>
+                    <h2>Лицензия Minecraft</h2>
+                    <p class="tagline">Твой пропуск в бесконечный мир</p>
+                </div>
+
+                <div class="credentials-grid">
+
+                    <div class="field-group">
+                        <label>Login Email</label>
+                        <div class="input-wrapper">
+                            <input type="text" value="rloveyaKixvQi6@outlook.com" readonly id="email">
+                            <button onclick="copyToClipboard('email', this)"><ion-icon
+                                    name="copy-outline"></ion-icon></button>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Password</label>
+                        <div class="input-wrapper">
+                            <input type="text" value="w1ttbqeutqowb5qg" readonly id="pass" class="blur">
+                            <button onclick="toggleReveal('pass')"><ion-icon name="eye-outline"></ion-icon></button>
+                            <button onclick="copyToClipboard('pass', this)"><ion-icon
+                                    name="copy-outline"></ion-icon></button>
+                        </div>
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label>Activation Key</label>
+                        <div class="input-wrapper key-wrapper">
+                            <input type="text" value="2F7BPGXABDEPLOCJ" readonly id="key">
+                            <button onclick="copyToClipboard('key', this)"><ion-icon
+                                    name="key-outline"></ion-icon></button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="actions">
+                    <a href="https://clck.ru/3QeBPe" target="_blank" class="cyber-btn">
+                        <span>Инструкция</span>
+                        <div class="glitch-effect"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
